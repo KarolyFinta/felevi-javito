@@ -1,0 +1,109 @@
+body {
+    box-sizing: border-box;
+    background-color: black;
+    font-family:monospace;
+    font-size: 12px;
+    color: white;
+    text-align:justify;
+    padding: 0;
+    margin: 0;
+}
+
+main {
+    max-width: 1200px, 80%;
+    margin: auto;
+    background-color: rgb(56, 56, 56);
+    display: grid;
+    grid-template-areas: 
+    "h h h h"
+    "n ar ar as"
+    "n ar ar as"
+    "f f f f";
+    
+}
+
+.sectionDiv {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+
+h2 {
+    font-weight: lighter;
+    border-bottom: 5px solid gray;
+}
+aside h3 {
+    font-style: italic;
+
+}
+nav {
+    grid-area: n;
+    background-color: rgb(126, 126, 126);
+    
+}
+a {
+    color: white;
+}
+nav li {
+    list-style: none;
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border: 5px solid gray;
+    
+}
+nav li:hover {
+    background-color: rgb(34, 34, 34);
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+header {
+    grid-area: h;
+}
+
+footer {
+    grid-area: f;
+}
+
+article {
+    padding: 10px;
+    grid-area: ar;
+}
+
+aside {
+    padding: 10px;
+    grid-area: as;
+    text-align: left;
+}
+
+
+img {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+
+@media screen and (max-width:600px) {
+    main {
+        display: grid;
+        grid-template-areas: 
+         "h"
+         "n"
+         "ar"
+         "as"
+         "f";
+  }
+  .sectionDiv {
+    grid-template-columns: 1fr;
+  }
+}
